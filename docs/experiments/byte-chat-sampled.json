@@ -1,0 +1,81 @@
+{
+  "base_sha256": "5016598a7c3da6f7d66e878363d1d7fc68c8cca477e93b791647d3527868c1d6",
+  "chat_sha256": "5e8ffcb31f78e4944ba43cd7d9a8f54a6156e829f0b061e42f69af4da8ea7fb1",
+  "prompts_sha256": "481e55dae77c7c4abf0c28236c3f427952a7d1c226c33a85e98cb2fdc21f7838",
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "max_new_tokens": 96,
+  "decoding": "sampled",
+  "temperature": 0.8,
+  "top_k": 40,
+  "repetition_penalty": 1.1,
+  "seed": 42,
+  "chat_system": "You are a helpful, concise assistant.",
+  "results": [
+    {
+      "category": "greeting",
+      "prompt": "Hello! How are you?",
+      "seed": 42,
+      "base": {
+        "text": "\n\n\nNatangace perg te.\n\nthicl t thinalse  oor Ineattretond ha d ade ameive ang S\nt pfo lk atih s ",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "I l iticticengisthan tasuhints tin comontatinthen ad te as t ite tang ien Fes s and gebure pris ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is 2 plus 2?",
+      "seed": 43,
+      "base": {
+        "text": "\n\nan ofbe, ma insay lure fe an a ma ch,, ve int harerenid tlwaInd oure acive turuses s a. a rdfm",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "Thet wand mmed ar hare wis w suge re waktung blurinsergy nd io tomethare alaligin d pwt tat id o",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "instruction",
+      "prompt": "Name one color.",
+      "seed": 44,
+      "base": {
+        "text": "\n\n\n\n uting tus n m ou. the t Png p fm in  a tetren ocor fhorck are.or hens cn avond caraterearve",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "Thofe aunt pung yocigeictod pral mongencolofica ofof  bmare ps s.goutitst theled d angofe tuet  ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "reasoning",
+      "prompt": "If it rains, should I take an umbrella?",
+      "seed": 45,
+      "base": {
+        "text": "ime tilsaenls tofhe. oin uloreule d we thethen pure izap:\n\nStaginshen atelevatond ngr mas masteo",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "ive tledve ad wachil antang.0 and athenticorinalprinalustheliti'ande t ig. cond to athoubnctrs \n",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "uncertainty",
+      "prompt": "What is the weather today?",
+      "seed": 46,
+      "base": {
+        "text": "\nCut 2st Tt taimiselvath thecy ofer s., irenosg a exoof vofo.\n\nchoche blle d P t pe anginve is c",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "5 e ra tan imicangiyiomofry te grit cussre t ito atisitino as mecerourore mptigetere ommping g. ",
+        "stop": "token_limit"
+      }
+    }
+  ]
+}

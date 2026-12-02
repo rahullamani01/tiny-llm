@@ -42,6 +42,8 @@ The [longer comparison](docs/experiments/tokenizer-long.md) adds learning curves
 multiple seeds and an estimated bits-per-byte metric.
 See the [corrected chat-training experiment](docs/experiments/chat-phase.md)
 for a candid first base-vs-SFT prompt inspection.
+The [byte-model generation inspection](docs/experiments/byte-chat-generation.md)
+compares greedy and seeded sampled replies.
 
 ## Roadmap
 - [x] Character tokenizer
