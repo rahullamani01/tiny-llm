@@ -1,0 +1,81 @@
+{
+  "base_sha256": "5016598a7c3da6f7d66e878363d1d7fc68c8cca477e93b791647d3527868c1d6",
+  "chat_sha256": "5e8ffcb31f78e4944ba43cd7d9a8f54a6156e829f0b061e42f69af4da8ea7fb1",
+  "prompts_sha256": "481e55dae77c7c4abf0c28236c3f427952a7d1c226c33a85e98cb2fdc21f7838",
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "max_new_tokens": 96,
+  "decoding": "greedy",
+  "temperature": 0.0,
+  "top_k": null,
+  "repetition_penalty": 1.0,
+  "seed": 42,
+  "chat_system": "You are a helpful, concise assistant.",
+  "results": [
+    {
+      "category": "greeting",
+      "prompt": "Hello! How are you?",
+      "seed": 42,
+      "base": {
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The and ang an an an and and ang and an and the and the and and the the the the the the the the ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is 2 plus 2?",
+      "seed": 43,
+      "base": {
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The an an ang an an an and and ang and an and the and the and an an the the the the the the the ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "instruction",
+      "prompt": "Name one color.",
+      "seed": 44,
+      "base": {
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The and and ang the the the and an the the and the an an an an an an and the the the the the the",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "reasoning",
+      "prompt": "If it rains, should I take an umbrella?",
+      "seed": 45,
+      "base": {
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The and an the the and the the the an the an and the the the the the the the the the the the the",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "uncertainty",
+      "prompt": "What is the weather today?",
+      "seed": 46,
+      "base": {
+        "text": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The the an an and and the an and the the an the an the an and the the the the the the the the th",
+        "stop": "token_limit"
+      }
+    }
+  ]
+}
