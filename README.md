@@ -44,6 +44,8 @@ See the [corrected chat-training experiment](docs/experiments/chat-phase.md)
 for a candid first base-vs-SFT prompt inspection.
 The [byte-model generation inspection](docs/experiments/byte-chat-generation.md)
 compares greedy and seeded sampled replies.
+The [longer byte-model run](docs/experiments/longer-byte-training.md) compares
+held-out loss and generated samples after additional training.
 
 ## Roadmap
 - [x] Character tokenizer

@@ -22,6 +22,7 @@ from checkpoint import save_checkpoint
 from model.model import TinyGPT
 from tokenizer import (
     BPETokenizer,
+    ByteTokenizer,
     CharTokenizer,
     tokenizer_from_state,
     with_special_tokens,
@@ -239,6 +240,37 @@ def test_sft_cli_trains_with_separate_holdout():
         ckpt = load_checkpoint(output)
         assert ckpt["step"] == 2
         assert ckpt["train_config"]["sft_objective"] == "next_token_v1"
+        assert ckpt["train_config"]["tokenizer"] == "char"
+
+
+def test_sft_records_inherited_base_tokenizer():
+    with tempfile.TemporaryDirectory() as tmp:
+        tok = ByteTokenizer()
+        cfg = dict(vocab_size=tok.vocab_size, block_size=8, n_embd=8,
+                   n_head=2, n_layer=1, dropout=0.1, tie_weights=False)
+        base = os.path.join(tmp, "base.pt")
+        save_checkpoint(base, TinyGPT(**cfg), None, cfg, tok.chars, 0, [], 1.0,
+                        tokenizer=tok.to_dict())
+        train = os.path.join(tmp, "train.jsonl")
+        val = os.path.join(tmp, "val.jsonl")
+        for path, prompt in ((train, "abba"), (val, "baab")):
+            with open(path, "w", encoding="utf-8") as f:
+                f.write(json.dumps({"messages": [
+                    {"role": "user", "content": prompt},
+                    {"role": "assistant", "content": "abababab"},
+                ]}) + "\n")
+        output = os.path.join(tmp, "chat.pt")
+        subprocess.run([
+            sys.executable, "-m", "training.sft", "--data", train, "--val-data", val,
+            "--init-from", base, "--out", output, "--block-size", "8",
+            "--n-embd", "8", "--n-head", "2", "--n-layer", "1",
+            "--batch-size", "2", "--max-steps", "1", "--warmup-steps", "0",
+            "--eval-interval", "1", "--eval-iters", "1", "--device", "cpu", "--no-plot",
+        ], check=True, capture_output=True)
+        from checkpoint import load_checkpoint
+        config = load_checkpoint(output)["train_config"]
+        assert config["tokenizer"] == "byte"
+        assert config["requested_tokenizer"] == "bpe"
 
 
 def test_load_conversations_and_split():

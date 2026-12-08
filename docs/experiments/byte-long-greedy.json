@@ -1,0 +1,81 @@
+{
+  "base_sha256": "dc902df9d0b8fa8d187b3ac813ac3de035e7c1694d6e2dd6cc9d8896e959211a",
+  "chat_sha256": "2b4afc1f5dd82a28c8140a1c6e5774d97299d375ffc6ae2cea1753eab29a45a3",
+  "prompts_sha256": "481e55dae77c7c4abf0c28236c3f427952a7d1c226c33a85e98cb2fdc21f7838",
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "max_new_tokens": 96,
+  "decoding": "greedy",
+  "temperature": 0.0,
+  "top_k": null,
+  "repetition_penalty": 1.0,
+  "seed": 42,
+  "chat_system": "You are a helpful, concise assistant.",
+  "results": [
+    {
+      "category": "greeting",
+      "prompt": "Hello! How are you?",
+      "seed": 42,
+      "base": {
+        "text": "The the the the the the the the the the the the the the the the the the the the the the the the ",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The the the the the the the the and the the the sto the and the the and the the the the and the ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is 2 plus 2?",
+      "seed": 43,
+      "base": {
+        "text": "Input:\n\nThe the the the the the the the the the the the the the the the the the the the the the ",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The the a seconst and the the the and the the the and the sto the the the and the and the the th",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "instruction",
+      "prompt": "Name one color.",
+      "seed": 44,
+      "base": {
+        "text": "Input:\n\nInput:\n\nThe the the the the the the the the the the the the the the the the the the the ",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The the the and the the and the the and the the the and the and the the the the the the the the ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "reasoning",
+      "prompt": "If it rains, should I take an umbrella?",
+      "seed": 45,
+      "base": {
+        "text": "Input:\n\nThe the the the the the the the the the the the the the the the the the the the the the ",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The and the and the and the and the and the the and the and the and the and the and the the and ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "uncertainty",
+      "prompt": "What is the weather today?",
+      "seed": 46,
+      "base": {
+        "text": "Input:\n\nInput:\nThe the the the the the the the the the the the the the the the the the the the t",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The the the the the the the and the the the the the the the and the the the the the the the the ",
+        "stop": "token_limit"
+      }
+    }
+  ]
+}
