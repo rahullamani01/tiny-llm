@@ -1,0 +1,81 @@
+{
+  "base_sha256": "dc902df9d0b8fa8d187b3ac813ac3de035e7c1694d6e2dd6cc9d8896e959211a",
+  "chat_sha256": "2b4afc1f5dd82a28c8140a1c6e5774d97299d375ffc6ae2cea1753eab29a45a3",
+  "prompts_sha256": "481e55dae77c7c4abf0c28236c3f427952a7d1c226c33a85e98cb2fdc21f7838",
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "max_new_tokens": 96,
+  "decoding": "sampled",
+  "temperature": 0.8,
+  "top_k": 40,
+  "repetition_penalty": 1.1,
+  "seed": 42,
+  "chat_system": "You are a helpful, concise assistant.",
+  "results": [
+    {
+      "category": "greeting",
+      "prompt": "Hello! How are you?",
+      "seed": 42,
+      "base": {
+        "text": "I to bat ack perg tharat ist the inalse agor aleattret t ing dindee mecentad bent pro leratio s ",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "Ot outical endist a staturing cognodernity in the and a the fite the out struch and give moparke",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "arithmetic",
+      "prompt": "What is 2 plus 2?",
+      "seed": 43,
+      "base": {
+        "text": "Itan of beima intey lexpure ande ma ck, ave in tharere id the Indeoure acive tout fe sea.\n\n\nAdde",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "The prand whe with a may spent gent on whing userceses, cuset thomen are and be a degyt takeld o",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "instruction",
+      "prompt": "Name one color.",
+      "seed": 44,
+      "base": {
+        "text": "The  mof gizedin maout the theng p folin clisetren on r foorck are. En mesocon aned corater arve",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "Thower ust \"Shaty a weith inperough addent and hoport be be partage the the to didisk of the to ",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "reasoning",
+      "prompt": "If it rains, should I take an umbrella?",
+      "seed": 45,
+      "base": {
+        "text": "Eme this eclake a homoin ull tus, de s the.\nThe the izepommm aginshe tatele ato land tous me me ",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "Everfled lead was in and agre and a cheed to tall invay whilder's ato a got and to a for nence \n",
+        "stop": "token_limit"
+      }
+    },
+    {
+      "category": "uncertainty",
+      "prompt": "What is the weather today?",
+      "seed": 46,
+      "base": {
+        "text": "Alut the be thimis the Gencouy the the sire os wof oren vof om couche blle de olspe anesovecis c",
+        "stop": "token_limit"
+      },
+      "chat": {
+        "text": "Aderval, a imical intre or fasight quessione in eaursitioon-st word frome antiges weas morke gea",
+        "stop": "token_limit"
+      }
+    }
+  ]
+}

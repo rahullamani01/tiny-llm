@@ -1,0 +1,153 @@
+{
+  "base": {
+    "checkpoint_sha256": "dc902df9d0b8fa8d187b3ac813ac3de035e7c1694d6e2dd6cc9d8896e959211a",
+    "step": 1000,
+    "model_config": {
+      "vocab_size": 256,
+      "block_size": 128,
+      "n_embd": 128,
+      "n_head": 4,
+      "n_layer": 2,
+      "dropout": 0.1,
+      "tie_weights": false,
+      "pos_embedding": "learned"
+    },
+    "train_config": {
+      "batch_size": 8,
+      "block_size": 128,
+      "n_embd": 128,
+      "n_head": 4,
+      "n_layer": 2,
+      "dropout": 0.1,
+      "lr": 0.001,
+      "min_lr": 0.0001,
+      "warmup_steps": 100,
+      "lr_schedule": "cosine",
+      "weight_decay": 0.01,
+      "grad_clip": 1.0,
+      "grad_accum_steps": 1,
+      "max_steps": 1000,
+      "eval_interval": 250,
+      "eval_iters": 10,
+      "patience": 0,
+      "val_fraction": 0.1,
+      "seed": 0,
+      "data": "data/cache/phase-chat-base.txt",
+      "device": "mps",
+      "tie_weights": false,
+      "pos_embedding": "learned",
+      "tokenizer": "byte",
+      "vocab_file": null,
+      "vocab_size": 256
+    },
+    "history": [
+      [
+        0,
+        5.594169044494629,
+        5.591266822814942
+      ],
+      [
+        250,
+        2.5609485149383544,
+        2.548314118385315
+      ],
+      [
+        500,
+        2.485802507400513,
+        2.4621095180511476
+      ],
+      [
+        750,
+        2.445614981651306,
+        2.4119715690612793
+      ],
+      [
+        1000,
+        2.2938897609710693,
+        2.3094656705856322
+      ]
+    ]
+  },
+  "chat": {
+    "checkpoint_sha256": "2b4afc1f5dd82a28c8140a1c6e5774d97299d375ffc6ae2cea1753eab29a45a3",
+    "step": 1000,
+    "model_config": {
+      "vocab_size": 261,
+      "block_size": 128,
+      "n_embd": 128,
+      "n_head": 4,
+      "n_layer": 2,
+      "dropout": 0.1,
+      "tie_weights": false,
+      "pos_embedding": "learned"
+    },
+    "train_config": {
+      "batch_size": 8,
+      "block_size": 128,
+      "n_embd": 128,
+      "n_head": 4,
+      "n_layer": 2,
+      "dropout": 0.1,
+      "lr": 0.0005,
+      "min_lr": 0.0001,
+      "warmup_steps": 100,
+      "lr_schedule": "cosine",
+      "weight_decay": 0.01,
+      "grad_clip": 1.0,
+      "grad_accum_steps": 1,
+      "max_steps": 1000,
+      "eval_interval": 250,
+      "eval_iters": 10,
+      "patience": 0,
+      "val_fraction": 0.1,
+      "seed": 0,
+      "data": "data/cache/phase-chat-train.jsonl",
+      "val_data": "data/cache/phase-chat-val.jsonl",
+      "eval_seed": 0,
+      "sft_objective": "next_token_v1",
+      "device": "mps",
+      "init_from": "checkpoints/phase-byte-long/base.pt",
+      "tokenizer": "bpe",
+      "vocab_file": null,
+      "vocab_size": 261,
+      "system": null,
+      "tie_weights": false,
+      "pos_embedding": "learned",
+      "sft_block_size": 128
+    },
+    "history": [
+      [
+        0,
+        2.4389097929000854,
+        2.4035852432250975
+      ],
+      [
+        250,
+        2.2579209089279173,
+        2.2475202083587646
+      ],
+      [
+        500,
+        2.1268282771110534,
+        2.1400479555130003
+      ],
+      [
+        750,
+        2.0461036920547486,
+        2.0614694595336913
+      ],
+      [
+        1000,
+        1.9997506141662598,
+        2.0244714498519896
+      ]
+    ]
+  },
+  "dataset_sha256": {
+    "data/cache/phase-chat-base.txt": "8e16bd498e886947cae443b93cc37d5e9472f125d6b45cd2b3d3f3eb8f87e654",
+    "data/cache/phase-chat-train.jsonl": "8c4a2a96a6dc8c8cb01e94824ac29af965766e842e465a2c4ce419843a808aab",
+    "data/cache/phase-chat-val.jsonl": "6cef948e2859de3a4e2778b81fe422e88df80d7b0bb085e2d5d646a9febda8b7"
+  },
+  "torch_version": "2.14.1",
+  "code_revision": "07ec6c1d96de16b9151bd79e9419a38ac37efcbc"
+}

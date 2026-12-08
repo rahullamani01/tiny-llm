@@ -1,0 +1,16 @@
+{
+  "checkpoint_sha256": "2b4afc1f5dd82a28c8140a1c6e5774d97299d375ffc6ae2cea1753eab29a45a3",
+  "data_sha256": "6cef948e2859de3a4e2778b81fe422e88df80d7b0bb085e2d5d646a9febda8b7",
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "context_tokens": 128,
+  "fallback_system": null,
+  "method": "conversation_separated_nonoverlapping_chunks_v1",
+  "metrics": {
+    "conversations": 300,
+    "scored_conversations": 300,
+    "assistant_target_tokens": 79404,
+    "loss_nats_per_token": 1.9708144595028982,
+    "perplexity": 7.176519092914191
+  }
+}
