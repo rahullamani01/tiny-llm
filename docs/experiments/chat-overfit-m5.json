@@ -1,0 +1,258 @@
+{
+  "purpose": "training-set memorization diagnostic; not a generalization benchmark",
+  "config": {
+    "steps": 400,
+    "eval_interval": 100,
+    "seed": 0,
+    "device": "mps",
+    "block_size": 64,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 2,
+    "dropout": 0.0,
+    "lr": 0.003,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01
+  },
+  "training_examples_sha256": "a54743844915cbab1acfe329ae311a81105265e201d13ba4051009a4a75f1771",
+  "system": "Answer briefly.",
+  "torch_version": "2.14.1",
+  "python_version": "3.14.4",
+  "history": [
+    {
+      "step": 0,
+      "loss": 5.578212738037109,
+      "exact_train": 0,
+      "train": [
+        {
+          "prompt": "Say red.",
+          "expected": "red",
+          "text": "Gb��\u0000kFt5\u0004�v�\u001c�",
+          "stop": "token_limit",
+          "exact": false
+        },
+        {
+          "prompt": "Say blue.",
+          "expected": "blue",
+          "text": "��\u0000�+�",
+          "stop": "other_special",
+          "exact": false
+        },
+        {
+          "prompt": "Say green.",
+          "expected": "green",
+          "text": "��\u0000kFt5\u0004�v�\u001c���",
+          "stop": "token_limit",
+          "exact": false
+        },
+        {
+          "prompt": "Say yellow.",
+          "expected": "yellow",
+          "text": "Q�+Ft5\u0004�v�\u001c���\u0000",
+          "stop": "token_limit",
+          "exact": false
+        }
+      ],
+      "held_out": [
+        {
+          "prompt": "Say purple.",
+          "text": "Q�+Ft5\u0004�v�\u001c���u",
+          "stop": "token_limit"
+        },
+        {
+          "prompt": "Repeat red.",
+          "text": "Q�+Ft5\u0004�v�\u001c���u",
+          "stop": "token_limit"
+        }
+      ]
+    },
+    {
+      "step": 100,
+      "loss": 0.010201111435890198,
+      "exact_train": 4,
+      "train": [
+        {
+          "prompt": "Say red.",
+          "expected": "red",
+          "text": "red",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say blue.",
+          "expected": "blue",
+          "text": "blue",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say green.",
+          "expected": "green",
+          "text": "green",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say yellow.",
+          "expected": "yellow",
+          "text": "yellow",
+          "stop": "<|end|>",
+          "exact": true
+        }
+      ],
+      "held_out": [
+        {
+          "prompt": "Say purple.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        },
+        {
+          "prompt": "Repeat red.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        }
+      ]
+    },
+    {
+      "step": 200,
+      "loss": 0.004080618731677532,
+      "exact_train": 4,
+      "train": [
+        {
+          "prompt": "Say red.",
+          "expected": "red",
+          "text": "red",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say blue.",
+          "expected": "blue",
+          "text": "blue",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say green.",
+          "expected": "green",
+          "text": "green",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say yellow.",
+          "expected": "yellow",
+          "text": "yellow",
+          "stop": "<|end|>",
+          "exact": true
+        }
+      ],
+      "held_out": [
+        {
+          "prompt": "Say purple.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        },
+        {
+          "prompt": "Repeat red.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        }
+      ]
+    },
+    {
+      "step": 300,
+      "loss": 0.0022566369734704494,
+      "exact_train": 4,
+      "train": [
+        {
+          "prompt": "Say red.",
+          "expected": "red",
+          "text": "red",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say blue.",
+          "expected": "blue",
+          "text": "blue",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say green.",
+          "expected": "green",
+          "text": "green",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say yellow.",
+          "expected": "yellow",
+          "text": "yellow",
+          "stop": "<|end|>",
+          "exact": true
+        }
+      ],
+      "held_out": [
+        {
+          "prompt": "Say purple.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        },
+        {
+          "prompt": "Repeat red.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        }
+      ]
+    },
+    {
+      "step": 400,
+      "loss": 0.001458650571294129,
+      "exact_train": 4,
+      "train": [
+        {
+          "prompt": "Say red.",
+          "expected": "red",
+          "text": "red",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say blue.",
+          "expected": "blue",
+          "text": "blue",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say green.",
+          "expected": "green",
+          "text": "green",
+          "stop": "<|end|>",
+          "exact": true
+        },
+        {
+          "prompt": "Say yellow.",
+          "expected": "yellow",
+          "text": "yellow",
+          "stop": "<|end|>",
+          "exact": true
+        }
+      ],
+      "held_out": [
+        {
+          "prompt": "Say purple.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        },
+        {
+          "prompt": "Repeat red.",
+          "text": "yellow",
+          "stop": "<|end|>"
+        }
+      ]
+    }
+  ]
+}
