@@ -46,6 +46,8 @@ The [byte-model generation inspection](docs/experiments/byte-chat-generation.md)
 compares greedy and seeded sampled replies.
 The [longer byte-model run](docs/experiments/longer-byte-training.md) compares
 held-out loss and generated samples after additional training.
+The [chat memorization diagnostic](docs/experiments/chat-overfit.md) checks
+whether a tiny model can learn a handful of deliberately repeated examples.
 
 ## Roadmap
 - [x] Character tokenizer
