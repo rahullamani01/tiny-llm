@@ -48,6 +48,8 @@ The [longer byte-model run](docs/experiments/longer-byte-training.md) compares
 held-out loss and generated samples after additional training.
 The [chat memorization diagnostic](docs/experiments/chat-overfit.md) checks
 whether a tiny model can learn a handful of deliberately repeated examples.
+The [normal SFT follow-up](docs/experiments/normal-sft-overfit.md) runs the
+same task through the actual random-window training pipeline.
 
 ## Roadmap
 - [x] Character tokenizer
