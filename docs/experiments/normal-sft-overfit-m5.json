@@ -1,0 +1,147 @@
+{
+  "purpose": "normal SFT memorization diagnostic, not a generalization benchmark",
+  "train_examples_sha256": "a54743844915cbab1acfe329ae311a81105265e201d13ba4051009a4a75f1771",
+  "held_out_prompts_match_previous": true,
+  "checkpoint_sha256": "ae5416a0716ffe8348bf90c7d7637b88b42e681502e6502fc068d22e4d5f7b26",
+  "checkpoint_step": 400,
+  "torch_version": "2.14.1",
+  "model_config": {
+    "vocab_size": 261,
+    "block_size": 64,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 2,
+    "dropout": 0.0,
+    "tie_weights": false,
+    "pos_embedding": "learned"
+  },
+  "train_config": {
+    "batch_size": 4,
+    "block_size": 64,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 2,
+    "dropout": 0.0,
+    "lr": 0.003,
+    "min_lr": 0.0001,
+    "warmup_steps": 0,
+    "lr_schedule": "none",
+    "weight_decay": 0.01,
+    "grad_clip": 0.0,
+    "grad_accum_steps": 1,
+    "max_steps": 400,
+    "eval_interval": 100,
+    "eval_iters": 10,
+    "patience": 0,
+    "val_fraction": 0.1,
+    "seed": 0,
+    "data": "checkpoints/normal-sft-overfit-v3/train.jsonl",
+    "val_data": "checkpoints/normal-sft-overfit-v3/val.jsonl",
+    "eval_seed": 0,
+    "sft_objective": "next_token_v1",
+    "device": "mps",
+    "init_from": null,
+    "tokenizer": "byte",
+    "requested_tokenizer": "byte",
+    "vocab_file": "checkpoints/normal-sft-overfit-v3/chat-vocab.json",
+    "vocab_size": 261,
+    "system": null,
+    "tie_weights": false,
+    "pos_embedding": "learned",
+    "sft_block_size": 64
+  },
+  "sampled_loss_history": [
+    [
+      0,
+      5.574163770675659,
+      5.575473785400391
+    ],
+    [
+      100,
+      0.22776622623205184,
+      6.0254905223846436
+    ],
+    [
+      200,
+      0.18878865987062454,
+      6.850353145599366
+    ],
+    [
+      300,
+      0.13968342617154123,
+      7.120156383514404
+    ],
+    [
+      400,
+      0.1162582840770483,
+      7.305257940292359
+    ]
+  ],
+  "first_answer_token_window_coverage": [
+    {
+      "prompt": "Say red.",
+      "candidate_windows": 28,
+      "windows_with_full_user": 18
+    },
+    {
+      "prompt": "Say blue.",
+      "candidate_windows": 61,
+      "windows_with_full_user": 50
+    },
+    {
+      "prompt": "Say green.",
+      "candidate_windows": 44,
+      "windows_with_full_user": 44
+    },
+    {
+      "prompt": "Say yellow.",
+      "candidate_windows": 7,
+      "windows_with_full_user": 7
+    }
+  ],
+  "train_replies": [
+    {
+      "prompt": "Say red.",
+      "expected": "red",
+      "text": "red",
+      "stop": "<|end|>",
+      "exact": true
+    },
+    {
+      "prompt": "Say blue.",
+      "expected": "blue",
+      "text": "blue",
+      "stop": "<|end|>",
+      "exact": true
+    },
+    {
+      "prompt": "Say green.",
+      "expected": "green",
+      "text": "greeeeeen",
+      "stop": "<|end|>",
+      "exact": false
+    },
+    {
+      "prompt": "Say yellow.",
+      "expected": "yellow",
+      "text": "red",
+      "stop": "<|end|>",
+      "exact": false
+    }
+  ],
+  "exact_train": 2,
+  "held_out_replies": [
+    {
+      "prompt": "Say purple.",
+      "expected": "purple",
+      "text": "blue",
+      "stop": "<|end|>"
+    },
+    {
+      "prompt": "Repeat red.",
+      "expected": "red",
+      "text": "red",
+      "stop": "<|end|>"
+    }
+  ]
+}
