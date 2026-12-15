@@ -1,0 +1,40 @@
+{
+  "windows": 20000,
+  "batch_size": 4,
+  "block_size": 64,
+  "seed": 0,
+  "token_stream_length": 140,
+  "fallback_windows": 0,
+  "cross_conversation_windows": 20000,
+  "examples": [
+    {
+      "prompt": "Say red.",
+      "first_answer_windows": 7332,
+      "first_answer_with_full_user": 4710,
+      "end_token_windows": 8119,
+      "supervised_token_occurrences": 30898
+    },
+    {
+      "prompt": "Say blue.",
+      "first_answer_windows": 16073,
+      "first_answer_with_full_user": 13138,
+      "end_token_windows": 16859,
+      "supervised_token_occurrences": 82723
+    },
+    {
+      "prompt": "Say green.",
+      "first_answer_windows": 11614,
+      "first_answer_with_full_user": 11614,
+      "end_token_windows": 10260,
+      "supervised_token_occurrences": 65612
+    },
+    {
+      "prompt": "Say yellow.",
+      "first_answer_windows": 1836,
+      "first_answer_with_full_user": 1836,
+      "end_token_windows": 262,
+      "supervised_token_occurrences": 7381
+    }
+  ],
+  "torch_version": "2.14.1"
+}

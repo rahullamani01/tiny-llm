@@ -50,6 +50,8 @@ The [chat memorization diagnostic](docs/experiments/chat-overfit.md) checks
 whether a tiny model can learn a handful of deliberately repeated examples.
 The [normal SFT follow-up](docs/experiments/normal-sft-overfit.md) runs the
 same task through the actual random-window training pipeline.
+The [sampler audit](docs/experiments/sft-sampler-audit.md) measures window
+exposure on that synthetic task.
 
 ## Roadmap
 - [x] Character tokenizer

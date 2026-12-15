@@ -17,6 +17,7 @@ MODULES = (
     "tests.test_evaluate_chat",
     "tests.test_chat_overfit",
     "tests.test_normal_sft_overfit",
+    "tests.test_sft_sampler_audit",
 )
 
 
