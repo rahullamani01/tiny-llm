@@ -1,0 +1,771 @@
+{
+  "purpose": "synthetic memorization experiment; production SFT is unchanged",
+  "device": "mps",
+  "torch_version": "2.14.1",
+  "train_examples_sha256": "a54743844915cbab1acfe329ae311a81105265e201d13ba4051009a4a75f1771",
+  "config": {
+    "steps": 400,
+    "batch_size": 4,
+    "block_size": 64,
+    "n_embd": 64,
+    "n_head": 4,
+    "n_layer": 2,
+    "dropout": 0.0,
+    "optimizer": "AdamW",
+    "lr": 0.003,
+    "weight_decay": 0.01,
+    "data_seed_offset": 1000
+  },
+  "runs": [
+    {
+      "method": "window",
+      "seed": 0,
+      "steps": 400,
+      "initial": {
+        "loss": 5.578212738037109,
+        "exact_train": 0,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "Gb��\u0000kFt5\u0004�v�\u001c�",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "��\u0000�+�",
+            "stop": "other_special",
+            "exact": false
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "��\u0000kFt5\u0004�v�\u001c���",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "Q�+Ft5\u0004�v�\u001c���\u0000",
+            "stop": "token_limit",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "Q�+Ft5\u0004�v�\u001c���u",
+            "stop": "token_limit"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "Q�+Ft5\u0004�v�\u001c���u",
+            "stop": "token_limit"
+          }
+        ]
+      },
+      "final": {
+        "loss": 1.3648459911346436,
+        "exact_train": 3,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "red",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "blue",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "green",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "blue",
+            "stop": "<|end|>",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "blue",
+            "stop": "<|end|>"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "red",
+            "stop": "<|end|>"
+          }
+        ]
+      },
+      "input_slots_including_padding": 102400,
+      "supervised_target_occurrences": 14949,
+      "exposure": [
+        {
+          "prompt": "Say red.",
+          "first_answer": 611,
+          "full_user": 392,
+          "end_token": 666
+        },
+        {
+          "prompt": "Say blue.",
+          "first_answer": 1287,
+          "full_user": 1085,
+          "end_token": 1337
+        },
+        {
+          "prompt": "Say green.",
+          "first_answer": 918,
+          "full_user": 918,
+          "end_token": 817
+        },
+        {
+          "prompt": "Say yellow.",
+          "first_answer": 136,
+          "full_user": 136,
+          "end_token": 23
+        }
+      ]
+    },
+    {
+      "method": "conversation",
+      "seed": 0,
+      "steps": 400,
+      "initial": {
+        "loss": 5.578212738037109,
+        "exact_train": 0,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "Gb��\u0000kFt5\u0004�v�\u001c�",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "��\u0000�+�",
+            "stop": "other_special",
+            "exact": false
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "��\u0000kFt5\u0004�v�\u001c���",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "Q�+Ft5\u0004�v�\u001c���\u0000",
+            "stop": "token_limit",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "Q�+Ft5\u0004�v�\u001c���u",
+            "stop": "token_limit"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "Q�+Ft5\u0004�v�\u001c���u",
+            "stop": "token_limit"
+          }
+        ]
+      },
+      "final": {
+        "loss": 0.0018958981381729245,
+        "exact_train": 4,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "red",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "blue",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "green",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "yellow",
+            "stop": "<|end|>",
+            "exact": true
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "ye",
+            "stop": "<|end|>"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "yeen",
+            "stop": "<|end|>"
+          }
+        ]
+      },
+      "input_slots_including_padding": 59200,
+      "supervised_target_occurrences": 8753,
+      "exposure": [
+        {
+          "prompt": "Say red.",
+          "first_answer": 434,
+          "full_user": 434,
+          "end_token": 434
+        },
+        {
+          "prompt": "Say blue.",
+          "first_answer": 374,
+          "full_user": 374,
+          "end_token": 374
+        },
+        {
+          "prompt": "Say green.",
+          "first_answer": 397,
+          "full_user": 397,
+          "end_token": 397
+        },
+        {
+          "prompt": "Say yellow.",
+          "first_answer": 395,
+          "full_user": 395,
+          "end_token": 395
+        }
+      ]
+    },
+    {
+      "method": "window",
+      "seed": 1,
+      "steps": 400,
+      "initial": {
+        "loss": 5.5105767250061035,
+        "exact_train": 0,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "�ﵣ�w���\u001dwE���",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "�#\u001d��&��\u001dw&a��",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "�E��&�ݳ\u0019y�E���\u001b",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "C�=���\u001dwE����\u001b3",
+            "stop": "token_limit",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "��=���\u001dwE����\u001b3",
+            "stop": "token_limit"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "\u001d�����\u0019yPE���\u001b3",
+            "stop": "token_limit"
+          }
+        ]
+      },
+      "final": {
+        "loss": 1.7215049266815186,
+        "exact_train": 3,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "red",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "blue",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "green",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "red",
+            "stop": "<|end|>",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "blue",
+            "stop": "<|end|>"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "red",
+            "stop": "<|end|>"
+          }
+        ]
+      },
+      "input_slots_including_padding": 102400,
+      "supervised_target_occurrences": 14895,
+      "exposure": [
+        {
+          "prompt": "Say red.",
+          "first_answer": 626,
+          "full_user": 412,
+          "end_token": 693
+        },
+        {
+          "prompt": "Say blue.",
+          "first_answer": 1290,
+          "full_user": 1081,
+          "end_token": 1361
+        },
+        {
+          "prompt": "Say green.",
+          "first_answer": 889,
+          "full_user": 889,
+          "end_token": 796
+        },
+        {
+          "prompt": "Say yellow.",
+          "first_answer": 137,
+          "full_user": 137,
+          "end_token": 16
+        }
+      ]
+    },
+    {
+      "method": "conversation",
+      "seed": 1,
+      "steps": 400,
+      "initial": {
+        "loss": 5.5105767250061035,
+        "exact_train": 0,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "�ﵣ�w���\u001dwE���",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "�#\u001d��&��\u001dw&a��",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "�E��&�ݳ\u0019y�E���\u001b",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "C�=���\u001dwE����\u001b3",
+            "stop": "token_limit",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "��=���\u001dwE����\u001b3",
+            "stop": "token_limit"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "\u001d�����\u0019yPE���\u001b3",
+            "stop": "token_limit"
+          }
+        ]
+      },
+      "final": {
+        "loss": 0.0018395715160295367,
+        "exact_train": 4,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "red",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "blue",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "green",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "yellow",
+            "stop": "<|end|>",
+            "exact": true
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "yellow",
+            "stop": "<|end|>"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "yeen",
+            "stop": "<|end|>"
+          }
+        ]
+      },
+      "input_slots_including_padding": 59200,
+      "supervised_target_occurrences": 8745,
+      "exposure": [
+        {
+          "prompt": "Say red.",
+          "first_answer": 408,
+          "full_user": 408,
+          "end_token": 408
+        },
+        {
+          "prompt": "Say blue.",
+          "first_answer": 403,
+          "full_user": 403,
+          "end_token": 403
+        },
+        {
+          "prompt": "Say green.",
+          "first_answer": 425,
+          "full_user": 425,
+          "end_token": 425
+        },
+        {
+          "prompt": "Say yellow.",
+          "first_answer": 364,
+          "full_user": 364,
+          "end_token": 364
+        }
+      ]
+    },
+    {
+      "method": "window",
+      "seed": 2,
+      "steps": 400,
+      "initial": {
+        "loss": 5.554931640625,
+        "exact_train": 0,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "?�A�\u0015ԋ?��Z�?�Զ",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "�A�\u0015ԋ?��Z?�}_��",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "��\u0015ԋ?��Z?�}_���",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "�\u0015ԋ?��Z?�}_���",
+            "stop": "other_special",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "�\u0015ԋ?��Z�?�Զ��0",
+            "stop": "token_limit"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "�ú�?��",
+            "stop": "other_special"
+          }
+        ]
+      },
+      "final": {
+        "loss": 2.0688960552215576,
+        "exact_train": 2,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "red",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "blue",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "gren",
+            "stop": "<|end|>",
+            "exact": false
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "re",
+            "stop": "<|end|>",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "blue",
+            "stop": "<|end|>"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "re",
+            "stop": "<|end|>"
+          }
+        ]
+      },
+      "input_slots_including_padding": 102400,
+      "supervised_target_occurrences": 14922,
+      "exposure": [
+        {
+          "prompt": "Say red.",
+          "first_answer": 576,
+          "full_user": 359,
+          "end_token": 647
+        },
+        {
+          "prompt": "Say blue.",
+          "first_answer": 1272,
+          "full_user": 1029,
+          "end_token": 1341
+        },
+        {
+          "prompt": "Say green.",
+          "first_answer": 933,
+          "full_user": 933,
+          "end_token": 840
+        },
+        {
+          "prompt": "Say yellow.",
+          "first_answer": 146,
+          "full_user": 146,
+          "end_token": 20
+        }
+      ]
+    },
+    {
+      "method": "conversation",
+      "seed": 2,
+      "steps": 400,
+      "initial": {
+        "loss": 5.554931640625,
+        "exact_train": 0,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "?�A�\u0015ԋ?��Z�?�Զ",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "�A�\u0015ԋ?��Z?�}_��",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "��\u0015ԋ?��Z?�}_���",
+            "stop": "token_limit",
+            "exact": false
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "�\u0015ԋ?��Z?�}_���",
+            "stop": "other_special",
+            "exact": false
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "�\u0015ԋ?��Z�?�Զ��0",
+            "stop": "token_limit"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "�ú�?��",
+            "stop": "other_special"
+          }
+        ]
+      },
+      "final": {
+        "loss": 0.001917370711453259,
+        "exact_train": 4,
+        "train": [
+          {
+            "prompt": "Say red.",
+            "expected": "red",
+            "text": "red",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say blue.",
+            "expected": "blue",
+            "text": "blue",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say green.",
+            "expected": "green",
+            "text": "green",
+            "stop": "<|end|>",
+            "exact": true
+          },
+          {
+            "prompt": "Say yellow.",
+            "expected": "yellow",
+            "text": "yellow",
+            "stop": "<|end|>",
+            "exact": true
+          }
+        ],
+        "held_out": [
+          {
+            "prompt": "Say purple.",
+            "text": "ye",
+            "stop": "<|end|>"
+          },
+          {
+            "prompt": "Repeat red.",
+            "text": "ye",
+            "stop": "<|end|>"
+          }
+        ]
+      },
+      "input_slots_including_padding": 59200,
+      "supervised_target_occurrences": 8738,
+      "exposure": [
+        {
+          "prompt": "Say red.",
+          "first_answer": 397,
+          "full_user": 397,
+          "end_token": 397
+        },
+        {
+          "prompt": "Say blue.",
+          "first_answer": 450,
+          "full_user": 450,
+          "end_token": 450
+        },
+        {
+          "prompt": "Say green.",
+          "first_answer": 371,
+          "full_user": 371,
+          "end_token": 371
+        },
+        {
+          "prompt": "Say yellow.",
+          "first_answer": 382,
+          "full_user": 382,
+          "end_token": 382
+        }
+      ]
+    }
+  ]
+}

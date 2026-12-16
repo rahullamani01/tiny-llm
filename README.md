@@ -52,6 +52,8 @@ The [normal SFT follow-up](docs/experiments/normal-sft-overfit.md) runs the
 same task through the actual random-window training pipeline.
 The [sampler audit](docs/experiments/sft-sampler-audit.md) measures window
 exposure on that synthetic task.
+The [batching comparison](docs/experiments/sft-batching-comparison.md) tests a
+conversation-aware alternative on the same tiny task.
 
 ## Roadmap
 - [x] Character tokenizer
