@@ -1,0 +1,15 @@
+{
+  "data_sha256": "8c4a2a96a6dc8c8cb01e94824ac29af965766e842e465a2c4ce419843a808aab",
+  "tokenizer": "utf8_byte",
+  "block_size": 128,
+  "stride": 128,
+  "summary": {
+    "conversations": 2700,
+    "conversations_without_targets": 0,
+    "conversations_with_truncated_context": 2520,
+    "chunks": 8626,
+    "input_tokens_including_overlap": 1100600,
+    "supervised_targets": 721513,
+    "max_chunks_per_conversation": 15
+  }
+}

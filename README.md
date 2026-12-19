@@ -54,6 +54,8 @@ The [sampler audit](docs/experiments/sft-sampler-audit.md) measures window
 exposure on that synthetic task.
 The [batching comparison](docs/experiments/sft-batching-comparison.md) tests a
 conversation-aware alternative on the same tiny task.
+The [long-conversation chunk prototype](docs/experiments/conversation-chunks.md)
+explores context and target coverage without changing production SFT.
 
 ## Roadmap
 - [x] Character tokenizer
