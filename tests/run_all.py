@@ -19,6 +19,7 @@ MODULES = (
     "tests.test_normal_sft_overfit",
     "tests.test_sft_sampler_audit",
     "tests.test_compare_sft_batches",
+    "tests.test_conversation_chunks",
 )
 
 
